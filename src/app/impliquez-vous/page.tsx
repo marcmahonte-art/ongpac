@@ -66,7 +66,7 @@ export default function ImpliquezVousPage() {
                 <div className="mt-6">
                   <Link
                     href="/contact"
-                    className="inline-flex items-center gap-2 rounded-lg bg-pac-navy px-5 py-3 font-heading text-sm font-bold text-white transition-colors hover:bg-pac-navy-dark"
+                    className="inline-flex items-center gap-2 rounded-full bg-pac-navy px-6 py-3 font-heading text-sm font-bold text-white transition-colors hover:bg-pac-navy-dark"
                   >
                     <span>Contacter l&apos;équipe pour soutenir</span>
                     <ArrowRight className="h-4 w-4" aria-hidden="true" />

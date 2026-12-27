@@ -9,6 +9,7 @@ import {
   ShieldCheck,
   Target,
   Users,
+  Wheat,
 } from "lucide-react";
 import {
   PROGRAMS,
@@ -18,48 +19,30 @@ import {
   assetPath,
 } from "@/lib/content";
 import { ProgramIcon } from "@/components/ui/ProgramIcon";
+import {
+  BrandWave,
+  SubtleCrossMotif,
+  WheatMotif,
+} from "@/components/ui/BrandMotifs";
 
 export default function HomePage() {
   return (
     <>
       {/* 1. HERO SECTION */}
-      <section className="relative overflow-hidden border-b border-pac-border bg-pac-white">
-        {/* Subtle graphic wave accent from PAC brand guide */}
-        <svg
-          aria-hidden="true"
-          className="pointer-events-none absolute -bottom-1 right-0 hidden h-40 w-full max-w-4xl opacity-90 lg:block"
-          viewBox="0 0 900 160"
-          fill="none"
-          preserveAspectRatio="none"
-        >
-          <path
-            d="M0 160 C240 120 420 20 900 70 L900 160 Z"
-            fill="#F5F7FA"
-          />
-          <path
-            d="M120 160 C340 115 560 40 900 95"
-            stroke="#F4D900"
-            strokeWidth="6"
-            fill="none"
-          />
-          <path
-            d="M280 160 C480 125 680 78 900 122"
-            stroke="#168FCB"
-            strokeWidth="4"
-            fill="none"
-          />
-        </svg>
+      <section className="relative overflow-hidden bg-pac-white">
+        <WheatMotif className="absolute top-6 right-[42%] hidden h-64 w-32 text-pac-yellow/30 lg:block" />
 
-        <div className="pac-container relative z-10 py-14 sm:py-18 lg:py-22">
+        <div className="pac-container relative z-10 py-12 sm:py-16 lg:py-20">
           <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-14">
             {/* Text column */}
             <div className="lg:col-span-6">
-              <p className="inline-flex items-center gap-2 rounded-full bg-pac-yellow px-4 py-1.5 font-heading text-xs font-bold uppercase tracking-wider text-pac-navy">
-                <span>{SITE_INFO.signature}</span>
+              <p className="inline-flex items-center gap-2 rounded-full bg-pac-yellow px-4 py-1.5 font-heading text-xs font-bold uppercase tracking-wider text-pac-navy shadow-xs">
+                <span>Agir ensemble pour {SITE_INFO.signature.toLowerCase()}</span>
               </p>
 
-              <h1 className="mt-6 font-heading text-3xl font-extrabold leading-tight text-pac-navy sm:text-4xl lg:text-[2.9rem] lg:leading-[1.12]">
-                {SITE_INFO.heroTitle}
+              <h1 className="mt-6 font-heading text-3xl font-extrabold leading-tight text-pac-navy sm:text-4xl lg:text-[2.95rem] lg:leading-[1.12]">
+                Partage ton pain avec celui qui a{" "}
+                <span className="text-pac-sky">faim</span>.
               </h1>
 
               <p className="mt-5 max-w-xl text-lg leading-relaxed text-pac-dark">
@@ -69,51 +52,30 @@ export default function HomePage() {
               <div className="mt-8 flex flex-col gap-3.5 sm:flex-row sm:items-center">
                 <Link
                   href="/ce-que-nous-faisons"
-                  className="inline-flex items-center justify-center gap-2 rounded-lg bg-pac-navy px-6 py-3.5 font-heading text-sm font-bold text-white shadow-sm transition-colors hover:bg-pac-navy-dark"
+                  className="inline-flex items-center justify-center gap-2 rounded-full bg-pac-navy px-7 py-3.5 font-heading text-sm font-bold text-white shadow-sm transition-colors hover:bg-pac-navy-dark"
                 >
                   <span>Découvrir nos actions</span>
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />
                 </Link>
                 <Link
                   href="/impliquez-vous"
-                  className="inline-flex items-center justify-center gap-2 rounded-lg bg-pac-yellow px-6 py-3.5 font-heading text-sm font-bold text-pac-navy shadow-sm transition-colors hover:bg-pac-yellow-hover"
+                  className="inline-flex items-center justify-center gap-2 rounded-full bg-pac-yellow px-7 py-3.5 font-heading text-sm font-bold text-pac-navy shadow-sm transition-colors hover:bg-pac-yellow-hover"
                 >
-                  <Heart className="h-4 w-4" aria-hidden="true" />
+                  <Heart className="h-4 w-4 fill-pac-navy" aria-hidden="true" />
                   <span>Nous soutenir</span>
                 </Link>
-              </div>
-
-              {/* Three quiet institutional trust markers */}
-              <div className="mt-10 grid grid-cols-1 gap-4 border-t border-pac-border pt-6 sm:grid-cols-3">
-                <div>
-                  <p className="font-heading text-xs font-bold uppercase tracking-wider text-pac-sky">
-                    Mission
-                  </p>
-                  <p className="mt-1 text-sm font-semibold text-pac-navy">
-                    Sécurité alimentaire
-                  </p>
-                </div>
-                <div>
-                  <p className="font-heading text-xs font-bold uppercase tracking-wider text-pac-sky">
-                    Principe
-                  </p>
-                  <p className="mt-1 text-sm font-semibold text-pac-navy">
-                    Aide impartiale &amp; digne
-                  </p>
-                </div>
-                <div>
-                  <p className="font-heading text-xs font-bold uppercase tracking-wider text-pac-sky">
-                    Gouvernance
-                  </p>
-                  <p className="mt-1 text-sm font-semibold text-pac-navy">
-                    Apolitique &amp; transparente
-                  </p>
-                </div>
+                <Link
+                  href="/a-propos"
+                  className="inline-flex items-center justify-center gap-2 rounded-full border-2 border-pac-navy bg-white px-6 py-3 font-heading text-sm font-bold text-pac-navy transition-colors hover:bg-pac-navy-soft"
+                >
+                  <span>En savoir plus</span>
+                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                </Link>
               </div>
             </div>
 
             {/* Image column */}
-            <div className="lg:col-span-6">
+            <div className="relative lg:col-span-6">
               <div className="relative overflow-hidden rounded-2xl border border-pac-border bg-pac-light shadow-lg">
                 <div className="relative aspect-[16/10] w-full">
                   <Image
@@ -138,13 +100,43 @@ export default function HomePage() {
             </div>
           </div>
         </div>
+
+        {/* Brand wave transitioning directly into the 3-pillar Navy strip */}
+        <BrandWave className="h-12 w-full sm:h-16" />
+
+        {/* 3-pillar identity strip directly from Brand Guide */}
+        <div className="bg-pac-navy text-white">
+          <div className="pac-container py-6">
+            <div className="grid grid-cols-1 divide-y divide-white/20 sm:grid-cols-3 sm:divide-x sm:divide-y-0">
+              <div className="flex items-center justify-center gap-3 py-3 sm:py-1">
+                <Wheat className="h-6 w-6 shrink-0 text-pac-yellow" aria-hidden="true" />
+                <span className="font-heading text-sm font-bold tracking-wide">
+                  Alimentation pour tous
+                </span>
+              </div>
+              <div className="flex items-center justify-center gap-3 py-3 sm:py-1">
+                <Users className="h-6 w-6 shrink-0 text-pac-yellow" aria-hidden="true" />
+                <span className="font-heading text-sm font-bold tracking-wide">
+                  Solidarité communautaire
+                </span>
+              </div>
+              <div className="flex items-center justify-center gap-3 py-3 sm:py-1">
+                <Handshake className="h-6 w-6 shrink-0 text-pac-yellow" aria-hidden="true" />
+                <span className="font-heading text-sm font-bold tracking-wide">
+                  Foi et partage
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
       </section>
 
       {/* 2. BLOC DE CONVICTION BIBLIQUE — LUC 9:13 */}
       <section className="bg-pac-light py-14 sm:py-16">
         <div className="pac-container">
-          <div className="mx-auto max-w-4xl rounded-2xl border border-pac-border border-l-4 border-l-pac-yellow bg-pac-white p-8 shadow-sm sm:p-10">
-            <div className="flex flex-col gap-6 md:flex-row md:items-center md:gap-8">
+          <div className="relative mx-auto max-w-4xl overflow-hidden rounded-2xl border border-pac-border border-l-4 border-l-pac-yellow bg-pac-white p-8 shadow-sm sm:p-10">
+            <SubtleCrossMotif className="absolute -right-2 -bottom-4 h-40 w-32 text-pac-navy/6" />
+            <div className="relative z-10 flex flex-col gap-6 md:flex-row md:items-center md:gap-8">
               <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl bg-pac-navy text-pac-yellow">
                 <BookOpen className="h-7 w-7" aria-hidden="true" />
               </div>
@@ -323,14 +315,14 @@ export default function HomePage() {
                 <div className="mt-8 flex flex-wrap gap-3">
                   <Link
                     href="/impliquez-vous#partenaire"
-                    className="inline-flex items-center gap-2 rounded-lg bg-pac-yellow px-5 py-3 font-heading text-sm font-bold text-pac-navy transition-colors hover:bg-pac-yellow-hover"
+                    className="inline-flex items-center gap-2 rounded-full bg-pac-yellow px-6 py-3 font-heading text-sm font-bold text-pac-navy transition-colors hover:bg-pac-yellow-hover"
                   >
                     <span>Soutenir cette ambition</span>
                     <ArrowRight className="h-4 w-4" aria-hidden="true" />
                   </Link>
                   <Link
                     href="/publications?cat=appel"
-                    className="inline-flex items-center gap-2 rounded-lg border border-white/30 px-5 py-3 font-heading text-sm font-bold text-white transition-colors hover:bg-white/10"
+                    className="inline-flex items-center gap-2 rounded-full border-2 border-white/40 px-6 py-3 font-heading text-sm font-bold text-white transition-colors hover:bg-white/10"
                   >
                     <span>Lire l&apos;appel à l&apos;action</span>
                   </Link>
@@ -532,14 +524,14 @@ export default function HomePage() {
           <div className="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row">
             <Link
               href="/impliquez-vous#partenaire"
-              className="inline-flex items-center gap-2 rounded-lg bg-pac-navy px-6 py-3.5 font-heading text-sm font-bold text-white shadow-sm transition-colors hover:bg-pac-navy-dark"
+              className="inline-flex items-center gap-2 rounded-full bg-pac-navy px-7 py-3.5 font-heading text-sm font-bold text-white shadow-sm transition-colors hover:bg-pac-navy-dark"
             >
               <span>Devenir partenaire</span>
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </Link>
             <Link
               href="/contact"
-              className="inline-flex items-center gap-2 rounded-lg border border-pac-navy bg-white px-6 py-3.5 font-heading text-sm font-bold text-pac-navy transition-colors hover:bg-pac-light"
+              className="inline-flex items-center gap-2 rounded-full border-2 border-pac-navy bg-white px-7 py-3.5 font-heading text-sm font-bold text-pac-navy transition-colors hover:bg-pac-light"
             >
               <span>Nous contacter</span>
             </Link>

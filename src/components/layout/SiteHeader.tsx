@@ -62,14 +62,16 @@ export function SiteHeader() {
           aria-label="Accueil ONG PAC — Programme Alimentaire Chrétien"
           onClick={() => setMobileOpen(false)}
         >
-          <Image
-            src={assetPath("/images/logo-pac.png")}
-            alt="Logo officiel ONG PAC — Programme Alimentaire Chrétien"
-            width={56}
-            height={56}
-            className="h-14 w-14 object-contain"
-            priority
-          />
+            <div className="shrink-0 p-1">
+              <Image
+                src={assetPath("/images/logo-pac.png")}
+                alt="Logo officiel ONG PAC — Programme Alimentaire Chrétien"
+                width={56}
+                height={56}
+                className="h-14 w-14 object-contain"
+                priority
+              />
+            </div>
           <div className="flex flex-col leading-tight">
             <span className="font-heading text-lg font-extrabold tracking-tight text-pac-navy sm:text-xl">
               ONG PAC
@@ -107,9 +109,9 @@ export function SiteHeader() {
         <div className="flex items-center gap-3">
           <Link
             href="/impliquez-vous"
-            className="hidden sm:inline-flex items-center gap-2 rounded-lg bg-pac-yellow px-4 py-2.5 font-heading text-sm font-bold text-pac-navy shadow-sm transition-colors hover:bg-pac-yellow-hover"
+            className="hidden sm:inline-flex items-center gap-2 rounded-full bg-pac-yellow px-5 py-2.5 font-heading text-sm font-bold text-pac-navy shadow-sm transition-colors hover:bg-pac-yellow-hover"
           >
-            <Heart className="h-4 w-4" aria-hidden="true" />
+            <Heart className="h-4 w-4 fill-pac-navy" aria-hidden="true" />
             <span>Nous soutenir</span>
           </Link>
 
@@ -157,9 +159,9 @@ export function SiteHeader() {
               <Link
                 href="/impliquez-vous"
                 onClick={() => setMobileOpen(false)}
-                className="inline-flex items-center justify-center gap-2 rounded-lg bg-pac-yellow px-4 py-3 font-heading text-sm font-bold text-pac-navy transition-colors hover:bg-pac-yellow-hover"
+                className="inline-flex items-center justify-center gap-2 rounded-full bg-pac-yellow px-5 py-3 font-heading text-sm font-bold text-pac-navy transition-colors hover:bg-pac-yellow-hover"
               >
-                <Heart className="h-4 w-4" aria-hidden="true" />
+                <Heart className="h-4 w-4 fill-pac-navy" aria-hidden="true" />
                 <span>Nous soutenir</span>
               </Link>
               <Link

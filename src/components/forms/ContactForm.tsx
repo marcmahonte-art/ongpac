@@ -180,9 +180,9 @@ export function ContactForm({
 
       <button
         type="submit"
-        className="inline-flex items-center justify-center gap-2 rounded-lg bg-pac-navy px-6 py-3.5 font-heading text-sm font-bold text-white shadow-sm transition-colors hover:bg-pac-navy-dark"
+        className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-pac-navy px-7 py-3.5 font-heading text-sm font-bold text-white shadow-sm transition-colors hover:bg-pac-navy-dark sm:w-auto"
       >
-        <span>Envoyer le message</span>
+        <span>Envoyer</span>
         <Send className="h-4 w-4" aria-hidden="true" />
       </button>
     </form>

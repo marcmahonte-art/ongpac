@@ -125,7 +125,7 @@ export default function CeQueNousFaisonsPage() {
           </div>
           <Link
             href="/impliquez-vous#partenaire"
-            className="inline-flex shrink-0 items-center gap-2 rounded-lg bg-pac-yellow px-6 py-3.5 font-heading text-sm font-bold text-pac-navy shadow-sm transition-colors hover:bg-pac-yellow-hover"
+            className="inline-flex shrink-0 items-center gap-2 rounded-full bg-pac-yellow px-7 py-3.5 font-heading text-sm font-bold text-pac-navy shadow-sm transition-colors hover:bg-pac-yellow-hover"
           >
             <span>Devenir partenaire</span>
             <ArrowRight className="h-4 w-4" aria-hidden="true" />

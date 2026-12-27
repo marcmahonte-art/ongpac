@@ -184,7 +184,7 @@ export default function AProposPage() {
           <div className="mt-8">
             <Link
               href="/publications?cat=rapport"
-              className="inline-flex items-center gap-2 rounded-lg bg-pac-navy px-5 py-3 font-heading text-sm font-bold text-white transition-colors hover:bg-pac-navy-dark"
+              className="inline-flex items-center gap-2 rounded-full bg-pac-navy px-6 py-3 font-heading text-sm font-bold text-white transition-colors hover:bg-pac-navy-dark"
             >
               <span>Consulter la rubrique Rapports</span>
               <ArrowRight className="h-4 w-4" aria-hidden="true" />

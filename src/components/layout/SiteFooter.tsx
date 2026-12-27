@@ -14,7 +14,7 @@ export function SiteFooter() {
           {/* Col 1 — Identité */}
           <div className="lg:col-span-4">
             <div className="flex items-center gap-3.5">
-              <div className="rounded-xl bg-white p-1.5 shadow-sm">
+              <div className="rounded-xl bg-white p-2.5 shadow-sm">
                 <Image
                   src={assetPath("/images/logo-pac.png")}
                   alt="Logo ONG PAC"
@@ -32,10 +32,11 @@ export function SiteFooter() {
                 </p>
               </div>
             </div>
-            <p className="mt-4 max-w-sm text-sm leading-relaxed text-white/80">
-              {SITE_INFO.signature}. Organisation humanitaire d&apos;inspiration
-              chrétienne engagée pour la sécurité alimentaire, la dignité et la
-              solidarité communautaire.
+            <p className="mt-4 max-w-sm text-sm leading-relaxed text-white/85">
+              L&apos;ONG PAC — Programme Alimentaire Chrétien est une
+              organisation humanitaire engagée pour lutter contre la faim,
+              soutenir les communautés et promouvoir la dignité humaine, dans
+              l&apos;esprit de l&apos;Évangile.
             </p>
             <p className="mt-4 inline-block rounded-full bg-pac-yellow px-3.5 py-1 font-heading text-xs font-bold text-pac-navy">
               « {SITE_INFO.motto} »
@@ -197,8 +198,14 @@ export function SiteFooter() {
         </div>
 
         {/* Bottom bar */}
-        <div className="mt-12 flex flex-col items-start justify-between gap-4 border-t border-white/15 pt-8 text-xs text-white/75 sm:flex-row sm:items-center">
-          <p>© 2026 ONG PAC — Programme Alimentaire Chrétien. Tous droits réservés.</p>
+        <div className="mt-12 flex flex-col items-start justify-between gap-4 border-t border-white/15 pt-8 text-xs text-white/80 md:flex-row md:items-center">
+          <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
+            <p>© 2026 ONG PAC — Programme Alimentaire Chrétien. Tous droits réservés.</p>
+            <span className="hidden text-pac-yellow sm:inline">|</span>
+            <p className="font-heading font-semibold italic text-pac-yellow">
+              Solidarité · Partage · Espérance
+            </p>
+          </div>
           <div className="flex flex-wrap items-center gap-5">
             <Link
               href="/mentions-legales"
