@@ -21,10 +21,12 @@
 }
 
 @layer base {
-  html {
+  html,
+  body {
     scroll-behavior: smooth;
     color: var(--color-pac-dark);
     background-color: var(--color-pac-white);
+    overflow-x: clip;
   }
 
   body {

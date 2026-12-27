@@ -26,8 +26,8 @@ export function SiteHeader() {
     <header className="sticky top-0 z-40 w-full border-b border-pac-border bg-pac-white/95 backdrop-blur">
       {/* Subtle institutional top bar */}
       <div className="bg-pac-navy text-white">
-        <div className="pac-container flex h-9 items-center justify-between text-xs font-medium">
-          <p className="truncate">
+        <div className="pac-container flex h-9 items-center justify-between gap-3 text-xs font-medium">
+          <p className="min-w-0 truncate">
             <span className="text-pac-yellow font-semibold">
               « {SITE_INFO.motto} »
             </span>
@@ -36,7 +36,7 @@ export function SiteHeader() {
               — {SITE_INFO.fullName}
             </span>
           </p>
-          <div className="flex items-center gap-4 shrink-0">
+          <div className="flex items-center gap-4 shrink-0 whitespace-nowrap">
             <Link
               href="/a-propos#transparence"
               className="hidden md:inline text-white/85 transition-colors hover:text-pac-yellow"
@@ -47,36 +47,37 @@ export function SiteHeader() {
               href="/login"
               className="inline-flex items-center gap-1.5 text-white/90 transition-colors hover:text-pac-yellow"
             >
-              <Lock className="h-3.5 w-3.5" aria-hidden="true" />
-              <span>Connexion équipe</span>
+              <Lock className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+              <span className="hidden sm:inline">Connexion équipe</span>
+              <span className="sm:hidden">Équipe</span>
             </Link>
           </div>
         </div>
       </div>
 
       {/* Main navigation bar */}
-      <div className="pac-container flex h-20 items-center justify-between gap-4">
+      <div className="pac-container flex h-16 sm:h-20 items-center justify-between gap-2 sm:gap-4">
         <Link
           href="/"
-          className="flex items-center gap-3 shrink-0"
+          className="flex min-w-0 items-center gap-2.5 sm:gap-3"
           aria-label="Accueil ONG PAC — Programme Alimentaire Chrétien"
           onClick={() => setMobileOpen(false)}
         >
-            <div className="shrink-0 p-1">
-              <Image
-                src={assetPath("/images/logo-pac.png")}
-                alt="Logo officiel ONG PAC — Programme Alimentaire Chrétien"
-                width={56}
-                height={56}
-                className="h-14 w-14 object-contain"
-                priority
-              />
-            </div>
-          <div className="flex flex-col leading-tight">
-            <span className="font-heading text-lg font-extrabold tracking-tight text-pac-navy sm:text-xl">
+          <div className="shrink-0 p-0.5 sm:p-1">
+            <Image
+              src={assetPath("/images/logo-pac.png")}
+              alt="Logo officiel ONG PAC — Programme Alimentaire Chrétien"
+              width={56}
+              height={56}
+              className="h-11 w-11 object-contain sm:h-14 sm:w-14"
+              priority
+            />
+          </div>
+          <div className="flex min-w-0 flex-col leading-tight">
+            <span className="font-heading text-base font-extrabold tracking-tight text-pac-navy sm:text-xl whitespace-nowrap">
               ONG PAC
             </span>
-            <span className="text-[11px] font-semibold uppercase tracking-wider text-pac-sky sm:text-xs">
+            <span className="truncate text-[10px] font-semibold uppercase tracking-wider text-pac-sky sm:text-xs">
               Programme Alimentaire Chrétien
             </span>
           </div>
@@ -85,7 +86,7 @@ export function SiteHeader() {
         {/* Desktop navigation */}
         <nav
           aria-label="Navigation principale"
-          className="hidden lg:flex items-center gap-1"
+          className="hidden lg:flex items-center gap-0.5 xl:gap-1"
         >
           {NAV_LINKS.map((link) => {
             const active = isActive(link.href);
@@ -93,7 +94,7 @@ export function SiteHeader() {
               <Link
                 key={link.href}
                 href={link.href}
-                className={`rounded-none px-3.5 py-2 font-heading text-sm font-semibold transition-colors ${
+                className={`whitespace-nowrap rounded-none px-2.5 py-2 font-heading text-[13px] font-semibold transition-colors xl:px-3.5 xl:text-sm ${
                   active
                     ? "bg-pac-navy-soft text-pac-navy"
                     : "text-pac-dark hover:bg-pac-light hover:text-pac-navy"
@@ -106,12 +107,12 @@ export function SiteHeader() {
         </nav>
 
         {/* Desktop CTA + Mobile toggle */}
-        <div className="flex items-center gap-3">
+        <div className="flex shrink-0 items-center gap-2 sm:gap-3">
           <Link
             href="/impliquez-vous"
-            className="hidden sm:inline-flex items-center gap-2 rounded-none bg-pac-yellow px-5 py-2.5 font-heading text-sm font-bold text-pac-navy shadow-sm transition-colors hover:bg-pac-yellow-hover"
+            className="hidden sm:inline-flex whitespace-nowrap items-center gap-2 rounded-none bg-pac-yellow px-4 py-2.5 font-heading text-xs font-bold text-pac-navy shadow-sm transition-colors hover:bg-pac-yellow-hover xl:px-5 xl:text-sm"
           >
-            <Heart className="h-4 w-4 fill-pac-navy" aria-hidden="true" />
+            <Heart className="h-4 w-4 shrink-0 fill-pac-navy" aria-hidden="true" />
             <span>Nous soutenir</span>
           </Link>
 
