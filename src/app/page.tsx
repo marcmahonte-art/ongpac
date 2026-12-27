@@ -52,24 +52,17 @@ export default function HomePage() {
               <div className="mt-8 flex flex-col flex-wrap gap-3 sm:flex-row sm:items-center">
                 <Link
                   href="/ce-que-nous-faisons"
-                  className="inline-flex whitespace-nowrap items-center justify-center gap-2 rounded-none bg-pac-navy px-6 py-3.5 font-heading text-sm font-bold text-white shadow-sm transition-colors hover:bg-pac-navy-dark"
+                  className="inline-flex whitespace-nowrap items-center justify-center gap-2 rounded-none bg-pac-navy px-7 py-3.5 font-heading text-sm font-bold text-white shadow-sm transition-colors hover:bg-pac-navy-dark"
                 >
                   <span>Découvrir nos actions</span>
                   <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
                 </Link>
                 <Link
                   href="/impliquez-vous"
-                  className="inline-flex whitespace-nowrap items-center justify-center gap-2 rounded-none bg-pac-yellow px-6 py-3.5 font-heading text-sm font-bold text-pac-navy shadow-sm transition-colors hover:bg-pac-yellow-hover"
+                  className="inline-flex whitespace-nowrap items-center justify-center gap-2 rounded-none bg-pac-yellow px-7 py-3.5 font-heading text-sm font-bold text-pac-navy shadow-sm transition-colors hover:bg-pac-yellow-hover"
                 >
                   <Heart className="h-4 w-4 shrink-0 fill-pac-navy" aria-hidden="true" />
                   <span>Nous soutenir</span>
-                </Link>
-                <Link
-                  href="/a-propos"
-                  className="inline-flex whitespace-nowrap items-center justify-center gap-2 rounded-none border-2 border-pac-navy bg-white px-6 py-3 font-heading text-sm font-bold text-pac-navy transition-colors hover:bg-pac-navy-soft"
-                >
-                  <span>En savoir plus</span>
-                  <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
                 </Link>
               </div>
             </div>
