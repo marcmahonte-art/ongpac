@@ -23,7 +23,7 @@ export default function PublicationsPage() {
         <div className="pac-container">
           <Suspense
             fallback={
-              <div className="rounded-2xl border border-pac-border bg-pac-light p-8 text-sm text-pac-muted">
+              <div className="rounded-none border border-pac-border bg-pac-light p-8 text-sm text-pac-muted">
                 Chargement des publications...
               </div>
             }

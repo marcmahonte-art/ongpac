@@ -25,7 +25,7 @@ export function ContactForm({
 
   if (submitted) {
     return (
-      <div className="rounded-2xl border border-pac-border bg-pac-sky-soft p-8 text-pac-navy">
+      <div className="rounded-none border border-pac-border bg-pac-sky-soft p-8 text-pac-navy">
         <div className="flex items-center gap-3">
           <CheckCircle2 className="h-6 w-6 text-pac-sky" aria-hidden="true" />
           <h3 className="font-heading text-lg font-bold">
@@ -50,7 +50,7 @@ export function ContactForm({
             setSubmitted(false);
             setMessage("");
           }}
-          className="mt-5 rounded-lg bg-pac-navy px-4 py-2 font-heading text-xs font-bold text-white hover:bg-pac-navy-dark"
+          className="mt-5 rounded-none bg-pac-navy px-4 py-2 font-heading text-xs font-bold text-white hover:bg-pac-navy-dark"
         >
           Envoyer un autre message
         </button>
@@ -75,7 +75,7 @@ export function ContactForm({
             value={name}
             onChange={(e) => setName(e.target.value)}
             placeholder="Votre nom et prénom"
-            className="mt-2 w-full rounded-lg border border-pac-border bg-white px-4 py-2.5 text-sm text-pac-dark placeholder:text-pac-muted focus:border-pac-sky"
+            className="mt-2 w-full rounded-none border border-pac-border bg-white px-4 py-2.5 text-sm text-pac-dark placeholder:text-pac-muted focus:border-pac-sky"
           />
         </div>
 
@@ -93,7 +93,7 @@ export function ContactForm({
             value={email}
             onChange={(e) => setEmail(e.target.value)}
             placeholder="vous@exemple.org"
-            className="mt-2 w-full rounded-lg border border-pac-border bg-white px-4 py-2.5 text-sm text-pac-dark placeholder:text-pac-muted focus:border-pac-sky"
+            className="mt-2 w-full rounded-none border border-pac-border bg-white px-4 py-2.5 text-sm text-pac-dark placeholder:text-pac-muted focus:border-pac-sky"
           />
         </div>
       </div>
@@ -112,7 +112,7 @@ export function ContactForm({
             value={country}
             onChange={(e) => setCountry(e.target.value)}
             placeholder="Ex. Burkina Faso, France..."
-            className="mt-2 w-full rounded-lg border border-pac-border bg-white px-4 py-2.5 text-sm text-pac-dark placeholder:text-pac-muted focus:border-pac-sky"
+            className="mt-2 w-full rounded-none border border-pac-border bg-white px-4 py-2.5 text-sm text-pac-dark placeholder:text-pac-muted focus:border-pac-sky"
           />
         </div>
 
@@ -127,7 +127,7 @@ export function ContactForm({
             id="contact-subject"
             value={subject}
             onChange={(e) => setSubject(e.target.value)}
-            className="mt-2 w-full rounded-lg border border-pac-border bg-white px-4 py-2.5 text-sm text-pac-dark focus:border-pac-sky"
+            className="mt-2 w-full rounded-none border border-pac-border bg-white px-4 py-2.5 text-sm text-pac-dark focus:border-pac-sky"
           >
             <option>Information générale</option>
             <option>Partenariat institutionnel</option>
@@ -153,7 +153,7 @@ export function ContactForm({
           value={message}
           onChange={(e) => setMessage(e.target.value)}
           placeholder="Expliquez-nous votre demande..."
-          className="mt-2 w-full rounded-lg border border-pac-border bg-white px-4 py-2.5 text-sm text-pac-dark placeholder:text-pac-muted focus:border-pac-sky"
+          className="mt-2 w-full rounded-none border border-pac-border bg-white px-4 py-2.5 text-sm text-pac-dark placeholder:text-pac-muted focus:border-pac-sky"
         />
       </div>
 
@@ -163,7 +163,7 @@ export function ContactForm({
           required
           checked={consent}
           onChange={(e) => setConsent(e.target.checked)}
-          className="mt-0.5 h-4 w-4 rounded border-pac-border accent-pac-navy"
+          className="mt-0.5 h-4 w-4 rounded-none border-pac-border accent-pac-navy"
         />
         <span>
           J&apos;accepte que les informations saisies soient utilisées uniquement
@@ -180,7 +180,7 @@ export function ContactForm({
 
       <button
         type="submit"
-        className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-pac-navy px-7 py-3.5 font-heading text-sm font-bold text-white shadow-sm transition-colors hover:bg-pac-navy-dark sm:w-auto"
+        className="inline-flex w-full items-center justify-center gap-2 rounded-none bg-pac-navy px-7 py-3.5 font-heading text-sm font-bold text-white shadow-sm transition-colors hover:bg-pac-navy-dark sm:w-auto"
       >
         <span>Envoyer</span>
         <Send className="h-4 w-4" aria-hidden="true" />

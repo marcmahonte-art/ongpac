@@ -28,7 +28,7 @@ export default function CeQueNousFaisonsPage() {
             <a
               key={program.id}
               href={`#${program.slug}`}
-              className="rounded-full border border-pac-border bg-white px-4 py-1.5 font-heading text-xs font-bold text-pac-navy transition-colors hover:border-pac-sky hover:text-pac-sky"
+              className="rounded-none border border-pac-border bg-white px-4 py-1.5 font-heading text-xs font-bold text-pac-navy transition-colors hover:border-pac-sky hover:text-pac-sky"
             >
               {program.shortTitle}
             </a>
@@ -43,17 +43,17 @@ export default function CeQueNousFaisonsPage() {
             <article
               key={program.id}
               id={program.slug}
-              className={`scroll-mt-32 rounded-2xl border border-pac-border p-8 shadow-sm sm:p-10 ${
+              className={`scroll-mt-32 rounded-none border border-pac-border p-8 shadow-sm sm:p-10 ${
                 index % 2 === 1 ? "bg-pac-light" : "bg-pac-white"
               }`}
             >
               <div className="flex flex-col gap-6 lg:flex-row lg:items-start lg:gap-10">
-                <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl bg-pac-navy text-pac-yellow">
+                <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-none bg-pac-navy text-pac-yellow">
                   <ProgramIcon name={program.icon} className="h-8 w-8" />
                 </div>
 
                 <div className="flex-1">
-                  <span className="inline-block rounded-full bg-pac-sky-soft px-3 py-1 font-heading text-xs font-bold uppercase tracking-wider text-pac-navy">
+                  <span className="inline-block rounded-none bg-pac-sky-soft px-3 py-1 font-heading text-xs font-bold uppercase tracking-wider text-pac-navy">
                     {program.category}
                   </span>
                   <h2 className="mt-3 font-heading text-2xl font-extrabold text-pac-navy sm:text-3xl">
@@ -64,7 +64,7 @@ export default function CeQueNousFaisonsPage() {
                   </p>
 
                   <div className="mt-6 grid grid-cols-1 gap-6 md:grid-cols-2">
-                    <div className="rounded-xl border border-pac-border bg-white p-5">
+                    <div className="rounded-none border border-pac-border bg-white p-5">
                       <h3 className="font-heading text-sm font-bold uppercase tracking-wider text-pac-sky">
                         Objectif
                       </h3>
@@ -79,7 +79,7 @@ export default function CeQueNousFaisonsPage() {
                       </p>
                     </div>
 
-                    <div className="rounded-xl border border-pac-border bg-white p-5">
+                    <div className="rounded-none border border-pac-border bg-white p-5">
                       <h3 className="font-heading text-sm font-bold uppercase tracking-wider text-pac-sky">
                         Modalités d&apos;intervention
                       </h3>
@@ -100,7 +100,7 @@ export default function CeQueNousFaisonsPage() {
                     </div>
                   </div>
 
-                  <div className="mt-5 flex items-start gap-2.5 rounded-xl bg-pac-navy-soft px-4 py-3 text-xs text-pac-navy">
+                  <div className="mt-5 flex items-start gap-2.5 rounded-none bg-pac-navy-soft px-4 py-3 text-xs text-pac-navy">
                     <Info className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" />
                     <p>{program.statusNote}</p>
                   </div>
@@ -125,7 +125,7 @@ export default function CeQueNousFaisonsPage() {
           </div>
           <Link
             href="/impliquez-vous#partenaire"
-            className="inline-flex shrink-0 items-center gap-2 rounded-full bg-pac-yellow px-7 py-3.5 font-heading text-sm font-bold text-pac-navy shadow-sm transition-colors hover:bg-pac-yellow-hover"
+            className="inline-flex shrink-0 items-center gap-2 rounded-none bg-pac-yellow px-7 py-3.5 font-heading text-sm font-bold text-pac-navy shadow-sm transition-colors hover:bg-pac-yellow-hover"
           >
             <span>Devenir partenaire</span>
             <ArrowRight className="h-4 w-4" aria-hidden="true" />

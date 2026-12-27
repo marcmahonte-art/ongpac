@@ -31,10 +31,10 @@ export default function ImpliquezVousPage() {
           {/* 1. Faire un don / Soutenir */}
           <article
             id="soutenir"
-            className="scroll-mt-28 rounded-2xl border border-pac-border border-l-4 border-l-pac-yellow bg-pac-light p-8 sm:p-10"
+            className="scroll-mt-28 rounded-none border border-pac-border border-l-4 border-l-pac-yellow bg-pac-light p-8 sm:p-10"
           >
             <div className="flex flex-col gap-6 lg:flex-row lg:items-start lg:gap-10">
-              <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl bg-pac-yellow text-pac-navy">
+              <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-none bg-pac-yellow text-pac-navy">
                 <Heart className="h-7 w-7" aria-hidden="true" />
               </div>
               <div className="flex-1">
@@ -51,7 +51,7 @@ export default function ImpliquezVousPage() {
                   ne collectons jamais de numéro de carte bancaire dans un
                   formulaire maison.
                 </p>
-                <div className="mt-4 flex items-start gap-2.5 rounded-xl bg-white p-4 text-sm text-pac-navy border border-pac-border">
+                <div className="mt-4 flex items-start gap-2.5 rounded-none bg-white p-4 text-sm text-pac-navy border border-pac-border">
                   <ShieldCheck
                     className="mt-0.5 h-5 w-5 shrink-0 text-pac-sky"
                     aria-hidden="true"
@@ -66,7 +66,7 @@ export default function ImpliquezVousPage() {
                 <div className="mt-6">
                   <Link
                     href="/contact"
-                    className="inline-flex items-center gap-2 rounded-full bg-pac-navy px-6 py-3 font-heading text-sm font-bold text-white transition-colors hover:bg-pac-navy-dark"
+                    className="inline-flex items-center gap-2 rounded-none bg-pac-navy px-6 py-3 font-heading text-sm font-bold text-white transition-colors hover:bg-pac-navy-dark"
                   >
                     <span>Contacter l&apos;équipe pour soutenir</span>
                     <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -80,9 +80,9 @@ export default function ImpliquezVousPage() {
           <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
             <article
               id="partenaire"
-              className="scroll-mt-28 flex flex-col rounded-2xl border border-pac-border bg-white p-7 shadow-sm"
+              className="scroll-mt-28 flex flex-col rounded-none border border-pac-border bg-white p-7 shadow-sm"
             >
-              <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-pac-navy-soft text-pac-navy">
+              <div className="flex h-12 w-12 items-center justify-center rounded-none bg-pac-navy-soft text-pac-navy">
                 <Handshake className="h-6 w-6" aria-hidden="true" />
               </div>
               <h2 className="mt-5 font-heading text-xl font-bold text-pac-navy">
@@ -104,9 +104,9 @@ export default function ImpliquezVousPage() {
 
             <article
               id="benevole"
-              className="scroll-mt-28 flex flex-col rounded-2xl border border-pac-border bg-white p-7 shadow-sm"
+              className="scroll-mt-28 flex flex-col rounded-none border border-pac-border bg-white p-7 shadow-sm"
             >
-              <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-pac-sky-soft text-pac-navy">
+              <div className="flex h-12 w-12 items-center justify-center rounded-none bg-pac-sky-soft text-pac-navy">
                 <Users className="h-6 w-6" aria-hidden="true" />
               </div>
               <h2 className="mt-5 font-heading text-xl font-bold text-pac-navy">
@@ -128,9 +128,9 @@ export default function ImpliquezVousPage() {
 
             <article
               id="eglises"
-              className="scroll-mt-28 flex flex-col rounded-2xl border border-pac-border bg-white p-7 shadow-sm"
+              className="scroll-mt-28 flex flex-col rounded-none border border-pac-border bg-white p-7 shadow-sm"
             >
-              <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-pac-yellow text-pac-navy">
+              <div className="flex h-12 w-12 items-center justify-center rounded-none bg-pac-yellow text-pac-navy">
                 <Church className="h-6 w-6" aria-hidden="true" />
               </div>
               <h2 className="mt-5 font-heading text-xl font-bold text-pac-navy">

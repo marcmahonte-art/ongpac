@@ -14,7 +14,7 @@ export default function LoginPage() {
   return (
     <section className="flex min-h-[70vh] items-center justify-center bg-pac-light py-16">
       <div className="pac-container flex justify-center">
-        <div className="w-full max-w-md rounded-2xl border border-pac-border bg-white p-8 shadow-sm sm:p-10">
+        <div className="w-full max-w-md rounded-none border border-pac-border bg-white p-8 shadow-sm sm:p-10">
           <div className="flex flex-col items-center text-center">
             <Image
               src={assetPath("/images/logo-pac.png")}
@@ -23,7 +23,7 @@ export default function LoginPage() {
               height={64}
               className="h-16 w-16 object-contain"
             />
-            <div className="mt-4 inline-flex items-center gap-1.5 rounded-full bg-pac-navy-soft px-3 py-1 font-heading text-xs font-bold uppercase tracking-wider text-pac-navy">
+            <div className="mt-4 inline-flex items-center gap-1.5 rounded-none bg-pac-navy-soft px-3 py-1 font-heading text-xs font-bold uppercase tracking-wider text-pac-navy">
               <Lock className="h-3.5 w-3.5" aria-hidden="true" />
               <span>Espace équipe</span>
             </div>
@@ -49,7 +49,7 @@ export default function LoginPage() {
                 type="email"
                 disabled
                 placeholder="prenom@ongpac.fr"
-                className="mt-2 w-full cursor-not-allowed rounded-lg border border-pac-border bg-pac-light px-4 py-2.5 text-sm text-pac-muted"
+                className="mt-2 w-full cursor-not-allowed rounded-none border border-pac-border bg-pac-light px-4 py-2.5 text-sm text-pac-muted"
               />
             </div>
 
@@ -65,20 +65,20 @@ export default function LoginPage() {
                 type="password"
                 disabled
                 placeholder="••••••••"
-                className="mt-2 w-full cursor-not-allowed rounded-lg border border-pac-border bg-pac-light px-4 py-2.5 text-sm text-pac-muted"
+                className="mt-2 w-full cursor-not-allowed rounded-none border border-pac-border bg-pac-light px-4 py-2.5 text-sm text-pac-muted"
               />
             </div>
 
             <button
               type="button"
               disabled
-              className="mt-2 w-full cursor-not-allowed rounded-lg bg-pac-navy/60 px-4 py-3 font-heading text-sm font-bold text-white"
+              className="mt-2 w-full cursor-not-allowed rounded-none bg-pac-navy/60 px-4 py-3 font-heading text-sm font-bold text-white"
             >
               Authentification en cours d&apos;intégration
             </button>
           </form>
 
-          <div className="mt-6 flex items-start gap-2.5 rounded-xl bg-pac-navy-soft p-3.5 text-xs text-pac-navy">
+          <div className="mt-6 flex items-start gap-2.5 rounded-none bg-pac-navy-soft p-3.5 text-xs text-pac-navy">
             <Info className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" />
             <p>
               Le fournisseur d&apos;authentification sécurisé (ex. Supabase

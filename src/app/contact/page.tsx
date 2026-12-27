@@ -24,14 +24,14 @@ export default function ContactPage() {
         <div className="pac-container grid grid-cols-1 gap-10 lg:grid-cols-12">
           {/* Contact info */}
           <div className="space-y-6 lg:col-span-5">
-            <div className="rounded-2xl border border-pac-border bg-pac-light p-6 sm:p-8">
+            <div className="rounded-none border border-pac-border bg-pac-light p-6 sm:p-8">
               <h2 className="font-heading text-xl font-extrabold text-pac-navy">
                 Coordonnées communiquées
               </h2>
 
               <div className="mt-6 space-y-5 text-sm">
                 <div className="flex items-start gap-3">
-                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-pac-navy text-pac-yellow">
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-none bg-pac-navy text-pac-yellow">
                     <Mail className="h-5 w-5" aria-hidden="true" />
                   </div>
                   <div>
@@ -48,7 +48,7 @@ export default function ContactPage() {
                 </div>
 
                 <div className="flex items-start gap-3">
-                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-pac-navy text-pac-yellow">
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-none bg-pac-navy text-pac-yellow">
                     <Phone className="h-5 w-5" aria-hidden="true" />
                   </div>
                   <div>
@@ -71,7 +71,7 @@ export default function ContactPage() {
                 </div>
               </div>
 
-              <div className="mt-6 flex items-start gap-2.5 rounded-xl border border-pac-border bg-white p-4 text-xs text-pac-muted">
+              <div className="mt-6 flex items-start gap-2.5 rounded-none border border-pac-border bg-white p-4 text-xs text-pac-muted">
                 <ShieldAlert
                   className="mt-0.5 h-4 w-4 shrink-0 text-pac-sky"
                   aria-hidden="true"
@@ -87,7 +87,7 @@ export default function ContactPage() {
 
           {/* Contact form */}
           <div className="lg:col-span-7">
-            <div className="rounded-2xl border border-pac-border bg-white p-6 shadow-sm sm:p-8">
+            <div className="rounded-none border border-pac-border bg-white p-6 shadow-sm sm:p-8">
               <h2 className="font-heading text-xl font-extrabold text-pac-navy">
                 Envoyer un message
               </h2>

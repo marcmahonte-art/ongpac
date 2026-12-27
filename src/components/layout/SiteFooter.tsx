@@ -14,7 +14,7 @@ export function SiteFooter() {
           {/* Col 1 — Identité */}
           <div className="lg:col-span-4">
             <div className="flex items-center gap-3.5">
-              <div className="rounded-xl bg-white p-2.5 shadow-sm">
+              <div className="rounded-none bg-white p-2.5 shadow-sm">
                 <Image
                   src={assetPath("/images/logo-pac.png")}
                   alt="Logo ONG PAC"
@@ -38,7 +38,7 @@ export function SiteFooter() {
               soutenir les communautés et promouvoir la dignité humaine, dans
               l&apos;esprit de l&apos;Évangile.
             </p>
-            <p className="mt-4 inline-block rounded-full bg-pac-yellow px-3.5 py-1 font-heading text-xs font-bold text-pac-navy">
+            <p className="mt-4 inline-block rounded-none bg-pac-yellow px-3.5 py-1 font-heading text-xs font-bold text-pac-navy">
               « {SITE_INFO.motto} »
             </p>
           </div>

@@ -53,7 +53,7 @@ export function PublicationsClient() {
   return (
     <div className="space-y-8">
       {/* Toolbar: filters + search */}
-      <div className="flex flex-col gap-4 rounded-2xl border border-pac-border bg-pac-light p-4 sm:flex-row sm:items-center sm:justify-between sm:p-5">
+      <div className="flex flex-col gap-4 rounded-none border border-pac-border bg-pac-light p-4 sm:flex-row sm:items-center sm:justify-between sm:p-5">
         <div className="flex flex-wrap gap-2" role="tablist" aria-label="Filtrer par catégorie">
           {FILTERS.map((f) => {
             const active = initialCat === f.key;
@@ -64,7 +64,7 @@ export function PublicationsClient() {
                 role="tab"
                 aria-selected={active}
                 onClick={() => setCategory(f.key)}
-                className={`rounded-lg px-4 py-2 font-heading text-xs font-bold transition-colors ${
+                className={`rounded-none px-4 py-2 font-heading text-xs font-bold transition-colors ${
                   active
                     ? "bg-pac-navy text-white"
                     : "border border-pac-border bg-white text-pac-navy hover:bg-pac-navy-soft"
@@ -87,14 +87,14 @@ export function PublicationsClient() {
             onChange={(e) => setQuery(e.target.value)}
             placeholder="Rechercher un titre, une zone..."
             aria-label="Rechercher une publication"
-            className="w-full rounded-lg border border-pac-border bg-white py-2.5 pr-4 pl-10 text-sm text-pac-dark placeholder:text-pac-muted focus:border-pac-sky"
+            className="w-full rounded-none border border-pac-border bg-white py-2.5 pr-4 pl-10 text-sm text-pac-dark placeholder:text-pac-muted focus:border-pac-sky"
           />
         </div>
       </div>
 
       {/* Results list */}
       {filtered.length === 0 ? (
-        <div className="rounded-2xl border border-pac-border bg-white p-10 text-center">
+        <div className="rounded-none border border-pac-border bg-white p-10 text-center">
           <p className="font-heading text-lg font-bold text-pac-navy">
             Aucune publication ne correspond à votre recherche.
           </p>
@@ -107,7 +107,7 @@ export function PublicationsClient() {
           {filtered.map((pub) => (
             <article
               key={pub.slug}
-              className="flex flex-col overflow-hidden rounded-2xl border border-pac-border bg-white shadow-sm transition-shadow hover:shadow-md"
+              className="flex flex-col overflow-hidden rounded-none border border-pac-border bg-white shadow-sm transition-shadow hover:shadow-md"
             >
               {pub.image ? (
                 <div className="relative aspect-[16/10] w-full bg-pac-light">
@@ -127,7 +127,7 @@ export function PublicationsClient() {
 
               <div className="flex flex-1 flex-col p-6">
                 <span
-                  className={`w-fit rounded-full px-3 py-1 font-heading text-[11px] font-bold uppercase tracking-wide ${
+                  className={`w-fit rounded-none px-3 py-1 font-heading text-[11px] font-bold uppercase tracking-wide ${
                     pub.category === "appel"
                       ? "bg-pac-yellow text-pac-navy"
                       : pub.category === "rapport"
@@ -160,7 +160,7 @@ export function PublicationsClient() {
                 <button
                   type="button"
                   onClick={() => setSelected(pub)}
-                  className="mt-5 w-full rounded-lg border border-pac-navy px-4 py-2.5 font-heading text-sm font-bold text-pac-navy transition-colors hover:bg-pac-navy hover:text-white"
+                  className="mt-5 w-full rounded-none border border-pac-navy px-4 py-2.5 font-heading text-sm font-bold text-pac-navy transition-colors hover:bg-pac-navy hover:text-white"
                 >
                   Lire la publication
                 </button>
@@ -180,17 +180,17 @@ export function PublicationsClient() {
           onClick={() => setSelected(null)}
         >
           <div
-            className="max-h-[88vh] w-full max-w-2xl overflow-y-auto rounded-2xl border border-pac-border bg-white p-6 shadow-xl sm:p-8"
+            className="max-h-[88vh] w-full max-w-2xl overflow-y-auto rounded-none border border-pac-border bg-white p-6 shadow-xl sm:p-8"
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex items-start justify-between gap-4">
-              <span className="rounded-full bg-pac-yellow px-3 py-1 font-heading text-xs font-bold uppercase text-pac-navy">
+              <span className="rounded-none bg-pac-yellow px-3 py-1 font-heading text-xs font-bold uppercase text-pac-navy">
                 {selected.categoryLabel}
               </span>
               <button
                 type="button"
                 onClick={() => setSelected(null)}
-                className="rounded-lg border border-pac-border px-3 py-1 text-xs font-bold text-pac-navy hover:bg-pac-light"
+                className="rounded-none border border-pac-border px-3 py-1 text-xs font-bold text-pac-navy hover:bg-pac-light"
               >
                 Fermer
               </button>
@@ -212,7 +212,7 @@ export function PublicationsClient() {
               ))}
             </div>
 
-            <div className="mt-6 flex items-start gap-2.5 rounded-xl bg-pac-navy-soft p-4 text-xs text-pac-navy">
+            <div className="mt-6 flex items-start gap-2.5 rounded-none bg-pac-navy-soft p-4 text-xs text-pac-navy">
               <Info className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" />
               <p>{selected.note}</p>
             </div>

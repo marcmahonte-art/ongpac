@@ -36,7 +36,7 @@ export default function HomePage() {
           <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-14">
             {/* Text column */}
             <div className="lg:col-span-6">
-              <p className="inline-flex items-center gap-2 rounded-full bg-pac-yellow px-4 py-1.5 font-heading text-xs font-bold uppercase tracking-wider text-pac-navy shadow-xs">
+              <p className="inline-flex items-center gap-2 rounded-none bg-pac-yellow px-4 py-1.5 font-heading text-xs font-bold uppercase tracking-wider text-pac-navy shadow-xs">
                 <span>Agir ensemble pour {SITE_INFO.signature.toLowerCase()}</span>
               </p>
 
@@ -52,21 +52,21 @@ export default function HomePage() {
               <div className="mt-8 flex flex-col gap-3.5 sm:flex-row sm:items-center">
                 <Link
                   href="/ce-que-nous-faisons"
-                  className="inline-flex items-center justify-center gap-2 rounded-full bg-pac-navy px-7 py-3.5 font-heading text-sm font-bold text-white shadow-sm transition-colors hover:bg-pac-navy-dark"
+                  className="inline-flex items-center justify-center gap-2 rounded-none bg-pac-navy px-7 py-3.5 font-heading text-sm font-bold text-white shadow-sm transition-colors hover:bg-pac-navy-dark"
                 >
                   <span>Découvrir nos actions</span>
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />
                 </Link>
                 <Link
                   href="/impliquez-vous"
-                  className="inline-flex items-center justify-center gap-2 rounded-full bg-pac-yellow px-7 py-3.5 font-heading text-sm font-bold text-pac-navy shadow-sm transition-colors hover:bg-pac-yellow-hover"
+                  className="inline-flex items-center justify-center gap-2 rounded-none bg-pac-yellow px-7 py-3.5 font-heading text-sm font-bold text-pac-navy shadow-sm transition-colors hover:bg-pac-yellow-hover"
                 >
                   <Heart className="h-4 w-4 fill-pac-navy" aria-hidden="true" />
                   <span>Nous soutenir</span>
                 </Link>
                 <Link
                   href="/a-propos"
-                  className="inline-flex items-center justify-center gap-2 rounded-full border-2 border-pac-navy bg-white px-6 py-3 font-heading text-sm font-bold text-pac-navy transition-colors hover:bg-pac-navy-soft"
+                  className="inline-flex items-center justify-center gap-2 rounded-none border-2 border-pac-navy bg-white px-6 py-3 font-heading text-sm font-bold text-pac-navy transition-colors hover:bg-pac-navy-soft"
                 >
                   <span>En savoir plus</span>
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -76,7 +76,7 @@ export default function HomePage() {
 
             {/* Image column */}
             <div className="relative lg:col-span-6">
-              <div className="relative overflow-hidden rounded-2xl border border-pac-border bg-pac-light shadow-lg">
+              <div className="relative overflow-hidden rounded-none border border-pac-border bg-pac-light shadow-lg">
                 <div className="relative aspect-[16/10] w-full">
                   <Image
                     src={assetPath("/images/hero-solidarite.jpg")}
@@ -134,10 +134,10 @@ export default function HomePage() {
       {/* 2. BLOC DE CONVICTION BIBLIQUE — LUC 9:13 */}
       <section className="bg-pac-light py-14 sm:py-16">
         <div className="pac-container">
-          <div className="relative mx-auto max-w-4xl overflow-hidden rounded-2xl border border-pac-border border-l-4 border-l-pac-yellow bg-pac-white p-8 shadow-sm sm:p-10">
+          <div className="relative mx-auto max-w-4xl overflow-hidden rounded-none border border-pac-border border-l-4 border-l-pac-yellow bg-pac-white p-8 shadow-sm sm:p-10">
             <SubtleCrossMotif className="absolute -right-2 -bottom-4 h-40 w-32 text-pac-navy/6" />
             <div className="relative z-10 flex flex-col gap-6 md:flex-row md:items-center md:gap-8">
-              <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl bg-pac-navy text-pac-yellow">
+              <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-none bg-pac-navy text-pac-yellow">
                 <BookOpen className="h-7 w-7" aria-hidden="true" />
               </div>
               <div className="flex-1">
@@ -195,7 +195,7 @@ export default function HomePage() {
             </div>
 
             <div className="lg:col-span-6">
-              <div className="rounded-2xl border border-pac-border bg-pac-navy p-8 text-white shadow-sm">
+              <div className="rounded-none border border-pac-border bg-pac-navy p-8 text-white shadow-sm">
                 <div className="flex items-center gap-2.5 text-pac-yellow">
                   <ShieldCheck className="h-5 w-5" aria-hidden="true" />
                   <p className="font-heading text-xs font-bold uppercase tracking-wider">
@@ -239,7 +239,7 @@ export default function HomePage() {
             </div>
             <Link
               href="/ce-que-nous-faisons"
-              className="inline-flex shrink-0 items-center gap-2 rounded-lg border border-pac-navy bg-white px-4 py-2.5 font-heading text-sm font-bold text-pac-navy transition-colors hover:bg-pac-navy hover:text-white"
+              className="inline-flex shrink-0 items-center gap-2 rounded-none border border-pac-navy bg-white px-4 py-2.5 font-heading text-sm font-bold text-pac-navy transition-colors hover:bg-pac-navy hover:text-white"
             >
               <span>Tous les programmes</span>
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -250,13 +250,13 @@ export default function HomePage() {
             {PROGRAMS.map((program) => (
               <article
                 key={program.id}
-                className="flex flex-col rounded-2xl border border-pac-border bg-pac-white p-6 shadow-sm transition-shadow hover:shadow-md"
+                className="flex flex-col rounded-none border border-pac-border bg-pac-white p-6 shadow-sm transition-shadow hover:shadow-md"
               >
                 <div className="flex items-center justify-between gap-3">
-                  <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-pac-sky-soft text-pac-navy">
+                  <div className="flex h-12 w-12 items-center justify-center rounded-none bg-pac-sky-soft text-pac-navy">
                     <ProgramIcon name={program.icon} className="h-6 w-6" />
                   </div>
-                  <span className="rounded-full bg-pac-navy-soft px-3 py-1 font-heading text-[11px] font-bold uppercase tracking-wide text-pac-navy">
+                  <span className="rounded-none bg-pac-navy-soft px-3 py-1 font-heading text-[11px] font-bold uppercase tracking-wide text-pac-navy">
                     {program.category}
                   </span>
                 </div>
@@ -284,10 +284,10 @@ export default function HomePage() {
       {/* 5. NOTRE AMBITION AU BURKINA FASO */}
       <section className="bg-pac-white py-16 sm:py-20">
         <div className="pac-container">
-          <div className="overflow-hidden rounded-2xl border border-pac-border bg-pac-navy text-white shadow-md">
+          <div className="overflow-hidden rounded-none border border-pac-border bg-pac-navy text-white shadow-md">
             <div className="grid grid-cols-1 lg:grid-cols-12">
               <div className="flex flex-col justify-center p-8 sm:p-10 lg:col-span-7 lg:p-12">
-                <div className="inline-flex w-fit items-center gap-2 rounded-full bg-pac-yellow px-3.5 py-1 font-heading text-xs font-bold uppercase tracking-wider text-pac-navy">
+                <div className="inline-flex w-fit items-center gap-2 rounded-none bg-pac-yellow px-3.5 py-1 font-heading text-xs font-bold uppercase tracking-wider text-pac-navy">
                   <Target className="h-3.5 w-3.5" aria-hidden="true" />
                   <span>Ambition / Objectif annoncé</span>
                 </div>
@@ -315,14 +315,14 @@ export default function HomePage() {
                 <div className="mt-8 flex flex-wrap gap-3">
                   <Link
                     href="/impliquez-vous#partenaire"
-                    className="inline-flex items-center gap-2 rounded-full bg-pac-yellow px-6 py-3 font-heading text-sm font-bold text-pac-navy transition-colors hover:bg-pac-yellow-hover"
+                    className="inline-flex items-center gap-2 rounded-none bg-pac-yellow px-6 py-3 font-heading text-sm font-bold text-pac-navy transition-colors hover:bg-pac-yellow-hover"
                   >
                     <span>Soutenir cette ambition</span>
                     <ArrowRight className="h-4 w-4" aria-hidden="true" />
                   </Link>
                   <Link
                     href="/publications?cat=appel"
-                    className="inline-flex items-center gap-2 rounded-full border-2 border-white/40 px-6 py-3 font-heading text-sm font-bold text-white transition-colors hover:bg-white/10"
+                    className="inline-flex items-center gap-2 rounded-none border-2 border-white/40 px-6 py-3 font-heading text-sm font-bold text-white transition-colors hover:bg-white/10"
                   >
                     <span>Lire l&apos;appel à l&apos;action</span>
                   </Link>
@@ -364,7 +364,7 @@ export default function HomePage() {
             {TRANSPARENCY_PILLARS.map((pillar) => (
               <div
                 key={pillar.label}
-                className="rounded-2xl border border-pac-border bg-pac-white p-6 shadow-sm"
+                className="rounded-none border border-pac-border bg-pac-white p-6 shadow-sm"
               >
                 <p className="font-heading text-xs font-bold uppercase tracking-wider text-pac-sky">
                   {pillar.label}
@@ -406,7 +406,7 @@ export default function HomePage() {
             {PUBLICATIONS.map((pub) => (
               <article
                 key={pub.slug}
-                className="flex flex-col overflow-hidden rounded-2xl border border-pac-border bg-pac-white shadow-sm transition-shadow hover:shadow-md"
+                className="flex flex-col overflow-hidden rounded-none border border-pac-border bg-pac-white shadow-sm transition-shadow hover:shadow-md"
               >
                 {pub.image ? (
                   <div className="relative aspect-[16/10] w-full bg-pac-light">
@@ -427,7 +427,7 @@ export default function HomePage() {
                 <div className="flex flex-1 flex-col p-6">
                   <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
                     <span
-                      className={`rounded-full px-3 py-1 font-heading font-bold uppercase tracking-wide ${
+                      className={`rounded-none px-3 py-1 font-heading font-bold uppercase tracking-wide ${
                         pub.category === "appel"
                           ? "bg-pac-yellow text-pac-navy"
                           : pub.category === "rapport"
@@ -481,8 +481,8 @@ export default function HomePage() {
           </div>
 
           <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-3">
-            <div className="rounded-2xl border border-pac-border bg-white p-6 text-center shadow-sm">
-              <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-xl bg-pac-navy-soft text-pac-navy">
+            <div className="rounded-none border border-pac-border bg-white p-6 text-center shadow-sm">
+              <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-none bg-pac-navy-soft text-pac-navy">
                 <Handshake className="h-6 w-6" aria-hidden="true" />
               </div>
               <h3 className="mt-4 font-heading text-lg font-bold text-pac-navy">
@@ -494,8 +494,8 @@ export default function HomePage() {
               </p>
             </div>
 
-            <div className="rounded-2xl border border-pac-border bg-white p-6 text-center shadow-sm">
-              <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-xl bg-pac-yellow text-pac-navy">
+            <div className="rounded-none border border-pac-border bg-white p-6 text-center shadow-sm">
+              <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-none bg-pac-yellow text-pac-navy">
                 <Heart className="h-6 w-6" aria-hidden="true" />
               </div>
               <h3 className="mt-4 font-heading text-lg font-bold text-pac-navy">
@@ -507,8 +507,8 @@ export default function HomePage() {
               </p>
             </div>
 
-            <div className="rounded-2xl border border-pac-border bg-white p-6 text-center shadow-sm">
-              <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-xl bg-pac-sky-soft text-pac-navy">
+            <div className="rounded-none border border-pac-border bg-white p-6 text-center shadow-sm">
+              <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-none bg-pac-sky-soft text-pac-navy">
                 <Users className="h-6 w-6" aria-hidden="true" />
               </div>
               <h3 className="mt-4 font-heading text-lg font-bold text-pac-navy">
@@ -524,14 +524,14 @@ export default function HomePage() {
           <div className="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row">
             <Link
               href="/impliquez-vous#partenaire"
-              className="inline-flex items-center gap-2 rounded-full bg-pac-navy px-7 py-3.5 font-heading text-sm font-bold text-white shadow-sm transition-colors hover:bg-pac-navy-dark"
+              className="inline-flex items-center gap-2 rounded-none bg-pac-navy px-7 py-3.5 font-heading text-sm font-bold text-white shadow-sm transition-colors hover:bg-pac-navy-dark"
             >
               <span>Devenir partenaire</span>
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </Link>
             <Link
               href="/contact"
-              className="inline-flex items-center gap-2 rounded-full border-2 border-pac-navy bg-white px-7 py-3.5 font-heading text-sm font-bold text-pac-navy transition-colors hover:bg-pac-light"
+              className="inline-flex items-center gap-2 rounded-none border-2 border-pac-navy bg-white px-7 py-3.5 font-heading text-sm font-bold text-pac-navy transition-colors hover:bg-pac-light"
             >
               <span>Nous contacter</span>
             </Link>

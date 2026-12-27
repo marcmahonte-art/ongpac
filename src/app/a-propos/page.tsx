@@ -27,7 +27,7 @@ export default function AProposPage() {
       {/* Mission & Vision */}
       <section className="bg-pac-white py-14 sm:py-20">
         <div className="pac-container grid grid-cols-1 gap-8 md:grid-cols-2">
-          <div className="rounded-2xl border border-pac-border bg-pac-light p-8">
+          <div className="rounded-none border border-pac-border bg-pac-light p-8">
             <p className="font-heading text-xs font-bold uppercase tracking-wider text-pac-sky">
               Notre mission
             </p>
@@ -42,7 +42,7 @@ export default function AProposPage() {
             </p>
           </div>
 
-          <div className="rounded-2xl border border-pac-border bg-pac-navy p-8 text-white">
+          <div className="rounded-none border border-pac-border bg-pac-navy p-8 text-white">
             <p className="font-heading text-xs font-bold uppercase tracking-wider text-pac-yellow">
               Notre vision
             </p>
@@ -71,7 +71,7 @@ export default function AProposPage() {
             {VALUES.map((value) => (
               <div
                 key={value.title}
-                className="rounded-2xl border border-pac-border bg-white p-6 shadow-sm"
+                className="rounded-none border border-pac-border bg-white p-6 shadow-sm"
               >
                 <h3 className="font-heading text-lg font-bold text-pac-navy">
                   {value.title}
@@ -88,9 +88,9 @@ export default function AProposPage() {
       {/* Approche chrétienne */}
       <section id="approche-chretienne" className="scroll-mt-28 bg-pac-white py-14 sm:py-20">
         <div className="pac-container">
-          <div className="rounded-2xl border border-pac-border border-l-4 border-l-pac-yellow bg-pac-light p-8 sm:p-10">
+          <div className="rounded-none border border-pac-border border-l-4 border-l-pac-yellow bg-pac-light p-8 sm:p-10">
             <div className="flex flex-col gap-6 md:flex-row md:items-start">
-              <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl bg-pac-navy text-pac-yellow">
+              <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-none bg-pac-navy text-pac-yellow">
                 <BookOpen className="h-7 w-7" aria-hidden="true" />
               </div>
               <div>
@@ -139,7 +139,7 @@ export default function AProposPage() {
             {TRANSPARENCY_PILLARS.map((pillar) => (
               <div
                 key={pillar.label}
-                className="rounded-2xl border border-pac-border bg-white p-6 shadow-sm"
+                className="rounded-none border border-pac-border bg-white p-6 shadow-sm"
               >
                 <p className="font-heading text-xs font-bold uppercase tracking-wider text-pac-sky">
                   {pillar.label}
@@ -154,7 +154,7 @@ export default function AProposPage() {
             ))}
           </div>
 
-          <div className="mt-8 rounded-2xl border border-pac-border bg-white p-6 sm:p-8">
+          <div className="mt-8 rounded-none border border-pac-border bg-white p-6 sm:p-8">
             <div className="flex items-center gap-2.5 text-pac-navy">
               <Globe className="h-5 w-5 text-pac-sky" aria-hidden="true" />
               <h3 className="font-heading text-lg font-bold">
@@ -173,7 +173,7 @@ export default function AProposPage() {
               {SITE_INFO.mentionedRegions.map((region) => (
                 <span
                   key={region}
-                  className="rounded-full border border-pac-border bg-pac-light px-3.5 py-1 text-xs font-semibold text-pac-navy"
+                  className="rounded-none border border-pac-border bg-pac-light px-3.5 py-1 text-xs font-semibold text-pac-navy"
                 >
                   {region}
                 </span>
@@ -184,7 +184,7 @@ export default function AProposPage() {
           <div className="mt-8">
             <Link
               href="/publications?cat=rapport"
-              className="inline-flex items-center gap-2 rounded-full bg-pac-navy px-6 py-3 font-heading text-sm font-bold text-white transition-colors hover:bg-pac-navy-dark"
+              className="inline-flex items-center gap-2 rounded-none bg-pac-navy px-6 py-3 font-heading text-sm font-bold text-white transition-colors hover:bg-pac-navy-dark"
             >
               <span>Consulter la rubrique Rapports</span>
               <ArrowRight className="h-4 w-4" aria-hidden="true" />

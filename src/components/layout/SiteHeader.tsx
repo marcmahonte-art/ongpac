@@ -93,7 +93,7 @@ export function SiteHeader() {
               <Link
                 key={link.href}
                 href={link.href}
-                className={`rounded-lg px-3.5 py-2 font-heading text-sm font-semibold transition-colors ${
+                className={`rounded-none px-3.5 py-2 font-heading text-sm font-semibold transition-colors ${
                   active
                     ? "bg-pac-navy-soft text-pac-navy"
                     : "text-pac-dark hover:bg-pac-light hover:text-pac-navy"
@@ -109,7 +109,7 @@ export function SiteHeader() {
         <div className="flex items-center gap-3">
           <Link
             href="/impliquez-vous"
-            className="hidden sm:inline-flex items-center gap-2 rounded-full bg-pac-yellow px-5 py-2.5 font-heading text-sm font-bold text-pac-navy shadow-sm transition-colors hover:bg-pac-yellow-hover"
+            className="hidden sm:inline-flex items-center gap-2 rounded-none bg-pac-yellow px-5 py-2.5 font-heading text-sm font-bold text-pac-navy shadow-sm transition-colors hover:bg-pac-yellow-hover"
           >
             <Heart className="h-4 w-4 fill-pac-navy" aria-hidden="true" />
             <span>Nous soutenir</span>
@@ -118,7 +118,7 @@ export function SiteHeader() {
           <button
             type="button"
             onClick={() => setMobileOpen((prev) => !prev)}
-            className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-pac-border text-pac-navy transition-colors hover:bg-pac-light lg:hidden"
+            className="inline-flex h-10 w-10 items-center justify-center rounded-none border border-pac-border text-pac-navy transition-colors hover:bg-pac-light lg:hidden"
             aria-label={mobileOpen ? "Fermer le menu" : "Ouvrir le menu"}
             aria-expanded={mobileOpen}
           >
@@ -145,7 +145,7 @@ export function SiteHeader() {
                   key={link.href}
                   href={link.href}
                   onClick={() => setMobileOpen(false)}
-                  className={`rounded-lg px-4 py-3 font-heading text-sm font-semibold transition-colors ${
+                  className={`rounded-none px-4 py-3 font-heading text-sm font-semibold transition-colors ${
                     active
                       ? "bg-pac-navy-soft text-pac-navy"
                       : "text-pac-dark hover:bg-pac-light hover:text-pac-navy"
@@ -159,7 +159,7 @@ export function SiteHeader() {
               <Link
                 href="/impliquez-vous"
                 onClick={() => setMobileOpen(false)}
-                className="inline-flex items-center justify-center gap-2 rounded-full bg-pac-yellow px-5 py-3 font-heading text-sm font-bold text-pac-navy transition-colors hover:bg-pac-yellow-hover"
+                className="inline-flex items-center justify-center gap-2 rounded-none bg-pac-yellow px-5 py-3 font-heading text-sm font-bold text-pac-navy transition-colors hover:bg-pac-yellow-hover"
               >
                 <Heart className="h-4 w-4 fill-pac-navy" aria-hidden="true" />
                 <span>Nous soutenir</span>
@@ -167,7 +167,7 @@ export function SiteHeader() {
               <Link
                 href="/login"
                 onClick={() => setMobileOpen(false)}
-                className="inline-flex items-center justify-center gap-2 rounded-lg border border-pac-border px-4 py-2.5 text-sm font-semibold text-pac-navy transition-colors hover:bg-pac-light"
+                className="inline-flex items-center justify-center gap-2 rounded-none border border-pac-border px-4 py-2.5 text-sm font-semibold text-pac-navy transition-colors hover:bg-pac-light"
               >
                 <Lock className="h-4 w-4" aria-hidden="true" />
                 <span>Connexion équipe</span>
